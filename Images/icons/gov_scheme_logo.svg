@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Background circle with soft gold / green gradient -->
+  <defs>
+    <linearGradient id="goldGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15803d" />
+      <stop offset="100%" stop-color="#0f5132" />
+    </linearGradient>
+    <linearGradient id="goldBadge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="50%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <linearGradient id="tiranga" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff9933" />
+      <stop offset="50%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#138808" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Ring -->
+  <circle cx="50" cy="50" r="47" fill="url(#goldGreen)" stroke="#ca8a04" stroke-width="2.5" />
+  <circle cx="50" cy="50" r="43" fill="none" stroke="#fef08a" stroke-width="0.8" stroke-dasharray="2,1.5" />
+
+  <!-- Center White Shield/Circle -->
+  <circle cx="50" cy="50" r="34" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" />
+
+  <!-- Top Tricolor Arc -->
+  <path d="M 24 44 A 28 28 0 0 1 76 44" fill="none" stroke="url(#tiranga)" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Government Pillars / Building Capitol -->
+  <!-- Pediment / Triangle Roof -->
+  <polygon points="50,22 35,30 65,30" fill="#b45309" stroke="#92400e" stroke-width="0.5" />
+  <rect x="36" y="30" width="28" height="2.5" fill="#ca8a04" rx="0.5" />
+
+  <!-- 4 Classical Pillars -->
+  <rect x="38" y="32.5" width="3.5" height="15" fill="#15803d" rx="0.5" />
+  <rect x="44.5" y="32.5" width="3.5" height="15" fill="#15803d" rx="0.5" />
+  <rect x="52" y="32.5" width="3.5" height="15" fill="#15803d" rx="0.5" />
+  <rect x="58.5" y="32.5" width="3.5" height="15" fill="#15803d" rx="0.5" />
+
+  <!-- Building Base -->
+  <rect x="34" y="47.5" width="32" height="3" fill="#ca8a04" rx="0.5" />
+  <rect x="32" y="50.5" width="36" height="2.5" fill="#b45309" rx="0.5" />
+
+  <!-- Left Wheat Stalk -->
+  <g fill="#d97706" stroke="#92400e" stroke-width="0.3">
+    <!-- Stem -->
+    <path d="M 23 68 C 22 55 25 45 32 38" fill="none" stroke="#ca8a04" stroke-width="1.2" stroke-linecap="round" />
+    <!-- Grains -->
+    <ellipse cx="27" cy="42" rx="2" ry="3.5" transform="rotate(-30 27 42)" />
+    <ellipse cx="24" cy="48" rx="2" ry="3.5" transform="rotate(-40 24 48)" />
+    <ellipse cx="23" cy="55" rx="2" ry="3.5" transform="rotate(-45 23 55)" />
+    <ellipse cx="24" cy="62" rx="2" ry="3.5" transform="rotate(-50 24 62)" />
+  </g>
+
+  <!-- Right Wheat Stalk -->
+  <g fill="#d97706" stroke="#92400e" stroke-width="0.3">
+    <!-- Stem -->
+    <path d="M 77 68 C 78 55 75 45 68 38" fill="none" stroke="#ca8a04" stroke-width="1.2" stroke-linecap="round" />
+    <!-- Grains -->
+    <ellipse cx="73" cy="42" rx="2" ry="3.5" transform="rotate(30 73 42)" />
+    <ellipse cx="76" cy="48" rx="2" ry="3.5" transform="rotate(40 76 48)" />
+    <ellipse cx="77" cy="55" rx="2" ry="3.5" transform="rotate(45 77 55)" />
+    <ellipse cx="76" cy="62" rx="2" ry="3.5" transform="rotate(50 76 62)" />
+  </g>
+
+  <!-- Bottom Golden Ribbon Banner -->
+  <path d="M 18 73 L 30 67 L 70 67 L 82 73 L 78 81 L 50 83 L 22 81 Z" fill="url(#goldBadge)" stroke="#92400e" stroke-width="0.8" />
+  
+  <!-- Ribbon Text: GOVT SCHEME -->
+  <text x="50" y="77" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="0.8">GOVT SCHEME</text>
+
+  <!-- Star at Top -->
+  <polygon points="50,11 51.5,15 56,15 52.5,17.5 54,21.5 50,19 46,21.5 47.5,17.5 44,15 48.5,15" fill="#fef08a" stroke="#ca8a04" stroke-width="0.3" />
+</svg>
